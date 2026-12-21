@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vale &amp; Santi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.0/font/bootstrap-icons.css" integrity="sha384-7ynz3n3tAGNUYFZD3cWe5PDcE36xj85vyFkawcF6tIwxvIecqKvfwLiaFdizhPpN" crossorigin="anonymous">
+<meta name="format-detection" content="telephone=no">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelementplayer.min.css" />
+
+</head>
+<body>
+    <header>
+       <!-- ⚠️ REVISAR: la foto PRINCIPAL va acá.
+            La toma style.css como fondo de .novios: reemplazar ese archivo. -->
+       <div class="novios">
+       </div>
+    </header>
+
+
+    <!-- ⚠️ REVISAR: en script.js poner la fecha del contador: 2027-01-30T18:30:00 -->
+    <h2  data-aos="fade-up" class="title">Faltan:</h2>
+    <div class="contador">
+        <div class="bloque">
+          <div data-aos="fade-up" id="dias" class="numero"></div>
+          <div data-aos="fade-up" class="etiqueta">Días</div>
+        </div>
+
+        <div class="bloque">
+          <div data-aos="fade-up" id="horas" class="numero"></div>
+          <div data-aos="fade-up" class="etiqueta">horas</div>
+        </div>
+
+        <div class="bloque">
+          <div data-aos="fade-up" id="minutos" class="numero"></div>
+          <div data-aos="fade-up" class="etiqueta">minutos</div>
+        </div>
+
+        <div class="bloque">
+          <div data-aos="fade-up" id="segundos" class="numero"></div>
+          <div data-aos="fade-up" class="etiqueta">segundos</div>
+        </div>
+    </div>
+
+
+  <main>
+     <h3 class="quote" data-aos="fade-up" >Historias que nos unen, <br> aventuras que nos esperan <br> y un día para recordar.</h3><br>
+
+  
+    <!-- ⚠️ REVISAR: reemplazar fecha.png por la de esta boda (Sábado 30.01.2027) -->
+    <img  data-aos="fade-up"  class="fecha" src="./img-editables/fecha.png" alt="Sábado 30 de enero de 2027">
+    <div class="information">
+
+      <div  class="information-bloque">
+        <img data-aos="fade-up" src="./figuras/relicario.png" alt="">
+        <h3 data-aos="fade-up">Civil y fiesta</h3>
+        <p data-aos="fade-up">18:30 hs - La Soñada <br>
+        Av. Gral. Artigas 15800, Ciudad de la Costa, Canelones</p>
+        <a  data-aos="fade-up" class="boton" target="_blank" href="https://maps.app.goo.gl/eSRgtHceSYmTdmd4A">Cómo llegar</a>
+      </div>
+
+    </div>
+  </main>
+
+
+
+  <div data-aos="fade-in" class="fotos">
+    <img src="./img-editables/2.png" alt="">
+  </div>
+
+
+  <div class="timeline">
+
+    <div class="iconos">
+
+        <div  class="iconos-block">
+            <img data-aos="fade-up"  src="./figuras/tulugar.png" alt="icono">
+            <p class="horario" data-aos="fade-up">18:30</p>
+            <p data-aos="fade-up" >Los esperamos</p>
+        </div>
+        <div  class="iconos-block">
+            <img data-aos="fade-up"  src="./figuras/anillos.png" alt="icono">
+            <p class="horario" data-aos="fade-up">19:00</p>
+            <p data-aos="fade-up" >Ceremonia y civil</p>
+        </div>
+        <div  class="iconos-block">
+            <!-- ⚠️ REVISAR: uso copas; si tenés un ícono de atardecer, cambialo acá -->
+            <img data-aos="fade-up"  src="./figuras/copas.png" alt="icono">
+            <p class="horario" data-aos="fade-up">19:40</p>
+            <p data-aos="fade-up" >Sunset &amp; recepción</p>
+        </div>
+        <div  class="iconos-block">
+            <!-- ⚠️ REVISAR: uso el ícono de fiesta; si tenés uno de vals, cambialo acá -->
+            <img data-aos="fade-up"  src="./figuras/fiesta.png" alt="icono">
+            <p class="horario" data-aos="fade-up">21:00</p>
+            <p data-aos="fade-up" >Vals</p>
+        </div>
+        <div  class="iconos-block">
+            <img data-aos="fade-up" src="./figuras/cena.png" alt="icono">
+            <p class="horario" data-aos="fade-up">23:00</p>
+            <p data-aos="fade-up">Cena</p>
+        </div>
+        <div  class="iconos-block">
+            <!-- ⚠️ REVISAR: falta ícono de torta/postre; dejo cena.png provisorio -->
+            <img data-aos="fade-up" src="./figuras/cena.png" alt="icono">
+            <p class="horario" data-aos="fade-up">01:00</p>
+            <p data-aos="fade-up">Algo dulce</p>
+        </div>
+        <div  class="iconos-block">
+            <!-- ⚠️ REVISAR: falta ícono de casa/luna; dejo tulugar.png provisorio -->
+            <img data-aos="fade-up" src="./figuras/tulugar.png" alt="icono">
+            <p class="horario" data-aos="fade-up">03:30</p>
+            <p data-aos="fade-up">Vuelta a casa</p>
+        </div>
+    </div>
+</div>
+
+
+  <div  data-aos="fade-in" class="fotos">
+    <img src="./img-editables/1.png" alt="">
+  </div>
+
+<main>
+    <div class="information">
+    <div   class="information-bloque">
+      <br>
+   <img src="./figuras/spotify.png" alt="">
+    <h3 data-aos="fade-up" >Playlist</h3>
+    <p data-aos="fade-up">¡Ayudanos a armar la música de la fiesta! Sumá esas canciones que no pueden faltar.</p>
+    <a class="boton" target="_blank" href="https://open.spotify.com/playlist/0WjcxLB4fltctsnH6zFznE?si=6f42GoLnRQWIdWw0Oihy4w">Sumar canciones</a>
+  </div>
+
+</div>
+  <div class="information">
+  <div  class="information-bloque">
+    <br>
+    <img src="./figuras/dresscode.png" alt="">
+    <h3 data-aos="fade-up" >Dress code - Formal</h3>
+    <p data-aos="fade-up" >¡El blanco se lo dejamos a la novia! 🤍 <br>
+    Evitemos también crema, beige y tonos similares.</p>
+  </div>
+
+</div>
+</main>
+<div class="forms">
+
+          <!-- ⚠️ REVISAR: pegar la URL del Apps Script de ESTA boda en action.
+               La planilla necesita las columnas: ASISTENCIA, NOMBRE, APELLIDO, DIETA, MENSAJE -->
+          <form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbwZrr2-L-iJIihZUl2zF6J7fTFMI8PQS-fdOtqGdfwOsvzg6mXS3fpVyNgw4K7mNou3bw/exec" class="formulario">
+
+            <label data-aos="fade-up" class="formtitle">¡Solo faltás vos! ¿Venís?</label>
+            <p data-aos="fade-up">Confirmá tu asistencia hasta el 9 de enero de 2027.</p>
+
+            <div class="radio-group">
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="sí" required />
+                <span>Sí</span>
+                </label>
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="no" />
+                <span>No</span>
+                </label>
+           
+            </div>
+
+            <input type="text" name="NOMBRE" placeholder="Nombre" required />
+            <input type="text" name="APELLIDO" placeholder="Apellido" required />
+            <select name="DIETA">
+    <option value="" disabled selected>Dieta especial</option>
+    <option value="Ninguna">Ninguna</option>
+    <option value="Vegetariano">Vegetariano</option>
+    <option value="Vegano">Vegano</option>
+    <option value="Celíaco (sin TACC)">Celíaco (sin TACC)</option>
+    <option value="Diabético">Diabético</option>
+    <option value="Otra">Otra</option>
+</select>
+            <textarea name="MENSAJE" placeholder="Contanos una de esas historias que empiezan con «¿se acuerdan cuando…?» 🤍"></textarea>
+
+            <button type="submit" class="boton">ENVIAR</button>
+        </form>
+
+
+    </div>
+
+<main>
+
+  <div  class="information-bloque">
+    <br>
+    <img  data-aos="fade-up"  src="./figuras/giftcard.png" alt="">
+    <h3  data-aos="fade-up" >Mesa de regalos</h3>
+
+    <p  data-aos="fade-up" >Si querés ayudarnos con nuestra soñada luna de miel…</p>
+    <div class="botones">
+      <a  data-aos="fade-in"  class="boton" onclick="copyToClipboard('3346129')" >Cuenta USD</a>
+      <a  data-aos="fade-in"  class="boton" onclick="copyToClipboard('3346137')">Cuenta UYU</a>
+    </div>
+     <p  data-aos="fade-up" >Hacé clic para copiar los datos. <br>
+     Banco Itaú <br>
+     Caja de ahorro en dólares (USD): N.º 3346129 <br>
+     Caja de ahorro en pesos (UYU): N.º 3346137 <br>
+     Titular: Valentina Illione</p>
+  </div>
+
+</main>
+<div   class="fotos">
+
+  <img data-aos="fade-up" src="./img-editables/5.png" alt="">
+</div>
+
+<div class="audiodiv">
+
+  <!-- ⚠️ REVISAR: subir el mp3 de "Ho Hey" (The Lumineers) con este nombre -->
+  <audio id="myAudio" preload="auto">
+  <source src="standbyme.mp3" type="audio/mpeg">
+</audio>
+  <div id="playPauseBtn" class="play">
+      <img src="./figuras/notamusical.png" alt="Icono de música">
+  </div>
+</div>
+    <footer>
+        <div class="contenido">
+         <div>
+           <img src="./figuras/logosiquiero.png" alt="icono si quiero">
+             <p>Hecho con &hearts; <br>
+             &#169 <b>Si,quiero!</b> - invitaciones inteligentes.
+             <br> Todos los derechos reservados.</p>
+         </div>
+
+         <div class="contenido-list">
+             <ul>
+                 <li><a target="_blank" href="https://www.instagram.com/siquiero.arg/"><i class="bi bi-instagram"></i></a></li>
+                 <li><a target="_blank" href="https://www.facebook.com/Invitaciones-web-112187784608681"><i class="bi bi-facebook"></i></a></li>
+                 <li><a target="_blank" href="mailto:siquiero.invitaciones@gmail.com"><i class="bi bi-envelope"></i></a></li>
+               </ul>
+         </div>
+        </div>
+
+     </footer>
+           <script src="form.js"></script>
+
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const audio = document.getElementById("myAudio");
+    const intentarPlay = () => {
+        audio.play().catch(e => {
+            console.warn("El navegador bloqueó la reproducción automática", e);
+        });
+        // saca todos los listeners para que se ejecute una sola vez
+        document.removeEventListener("scroll", intentarPlay);
+        document.removeEventListener("touchstart", intentarPlay);
+        document.removeEventListener("click", intentarPlay);
+        document.removeEventListener("keydown", intentarPlay);
+    };
+    document.addEventListener("scroll", intentarPlay, { passive: true });
+    document.addEventListener("touchstart", intentarPlay, { passive: true });
+    document.addEventListener("click", intentarPlay);
+    document.addEventListener("keydown", intentarPlay);
+});
+</script>
+      <script src="script.js"></script>
+      <script src="reproductor.js"></script>
+      <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+    <script>
+
+    function copyToClipboard(text) {
+       const tempInput = document.createElement("input");
+       document.body.appendChild(tempInput);
+       tempInput.value = text;
+       tempInput.select();
+       document.execCommand("copy");
+       document.body.removeChild(tempInput);
+       alert(`Copiaste el número de cuenta "${text}" a tu portapapeles`);
+     }
+   </script>
+</body>
+</html>
