@@ -1,5 +1,5 @@
 // Establecer la fecha de destino
-const fechaDestino = new Date("2027-01-23T19:30:59");
+const fechaDestino = new Date("2027-01-30T19:30:59");
 
 // Variable para almacenar el ID del intervalo
 let intervalo;
